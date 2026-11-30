@@ -557,3 +557,33 @@ body[data-game="gta"] .game-banner { background-image: url("img/gioco-gta.jpg");
 #record .h2, #regole .h2 { margin-bottom: 18px; }
 @media (max-width: 720px) { .brand span { display: inline; } }
 @media (max-width: 560px) { .kpis { display: grid; grid-template-columns: repeat(4, auto); justify-content: space-between; gap: 8px; } .kpis dt { font-size: .62rem; letter-spacing: .06em; } .kpis dd { font-size: 1.8rem; } }
+
+/* ---------- Pagine di testo statiche (archivio, giochi, stagioni, giocatori, regolamento) ---------- */
+body.sp { font-family: var(--font-body, system-ui, sans-serif); line-height: 1.6; }
+.sp-head { background: var(--fairway, #1f5a3a); color: #fff; }
+.sp-head-in { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 20px; padding-block: 12px; }
+.sp-brand { color: #fff; text-decoration: none; font: 800 1.5rem/1 var(--font-display, sans-serif); letter-spacing: .06em; }
+.sp-head nav { display: flex; flex-wrap: wrap; gap: 6px 16px; }
+.sp-head nav a { color: #fff; text-decoration: none; font-weight: 600; opacity: .9; }
+.sp-head nav a:hover { opacity: 1; text-decoration: underline; }
+.sp-main { max-width: 900px; padding-block: 20px 48px; }
+.sp-main p, .sp-main li { max-width: 72ch; }
+.sp-main a { color: inherit; text-decoration-color: var(--flag, #d7263d); text-underline-offset: 2px; }
+.sp-crumbs { font-size: .9rem; color: var(--muted); margin: 0 0 12px; }
+.sp-crumbs a { color: var(--muted); }
+.sp-h1 { font: 800 clamp(2rem, 6vw, 3rem)/1.05 var(--font-display, sans-serif); text-transform: uppercase; letter-spacing: .02em; margin: 8px 0 16px; text-wrap: balance; }
+.sp-main h2 { font: 800 1.6rem/1.1 var(--font-display, sans-serif); text-transform: uppercase; letter-spacing: .02em; margin: 36px 0 10px; }
+.sp-main h3 { font: 700 1.2rem/1.2 var(--font-display, sans-serif); margin: 22px 0 8px; }
+.sp-scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); margin: 10px 0 18px; }
+.sp-table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+.sp-table th { text-align: left; font: 600 .75rem/1.2 var(--font-display, sans-serif); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); padding: 10px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+.sp-table td { padding: 9px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.sp-table tr:last-child td { border-bottom: 0; }
+.sp-table.num td:nth-child(n+3), .sp-table.num th:nth-child(n+3) { text-align: right; white-space: nowrap; }
+.sp-table td { white-space: nowrap; }
+.sp-table td:has(> a[target="_blank"]), .sp-table.matches td:last-child { white-space: normal; min-width: 220px; }
+.sp-foot { border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; padding-block: 18px 32px; }
+.sp-foot a { color: inherit; }
+.home-about { max-width: 900px; }
+.home-about p { max-width: 75ch; }
+.home-about a { color: inherit; text-decoration-color: var(--flag, #d7263d); text-underline-offset: 2px; }
