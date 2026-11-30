@@ -154,7 +154,8 @@ NAV = [("index.html", "Classifiche live"), ("archivio.html", "Archivio"), ("rego
        ("chi-siamo.html", "Chi siamo")]
 
 
-def page(fname, title, desc, body, crumbs=()):
+def page(fname, title, desc, body, crumbs=(), banner=None):
+    ban = (f'<figure class="sp-banner"><img src="img/{banner}" alt="" width="1600" height="900" decoding="async"></figure>\n' if banner else "")
     trail = "".join(f'<a href="{h}">{e(t)}</a> › ' for h, t in crumbs)
     nav = "".join(f'<a href="{h}">{t}</a>' for h, t in NAV)
     return f"""<!doctype html>
@@ -171,13 +172,13 @@ def page(fname, title, desc, body, crumbs=()):
 <meta property="og:image" content="https://umc-melagodo.com/og-umc.jpg">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="style.css?v=20261130">
+<link rel="stylesheet" href="style.css?v=20261130b">
 </head>
 <body class="sp">
 <header class="sp-head"><div class="wrap sp-head-in"><a class="sp-brand" href="index.html">UMC</a><nav>{nav}</nav></div></header>
 <main class="wrap sp-main">
 <p class="sp-crumbs"><a href="index.html">UMC</a> › {trail}<span>{e(title)}</span></p>
-{body}
+{ban}{body}
 </main>
 <footer class="sp-foot"><div class="wrap">
 <p><a href="index.html">Classifiche</a> · <a href="archivio.html">Archivio</a> · <a href="regolamento.html">Regolamento</a> · <a href="chi-siamo.html">Chi siamo</a> · <a href="contatti.html">Contatti</a> · <a href="cookie.html">Privacy e cookie</a></p>
@@ -304,7 +305,7 @@ def game_page(gid):
         body.append(f"<h3>Le partite del {y}</h3>")
         body.append(match_table(st["matches"]))
     desc = f"{g['name']} nel gruppo MELAGODO: albo d'oro, classifica di sempre e tutte le partite stagione per stagione."
-    return page(f"gioco-{gid}.html", g["name"], desc, "\n".join(body), [("archivio.html", "Archivio")])
+    return page(f"gioco-{gid}.html", g["name"], desc, "\n".join(body), [("archivio.html", "Archivio")], banner="hero-golf.jpg" if gid == "golf" else f"gioco-{gid}.jpg")
 
 
 def golf_extras(ms):
@@ -412,7 +413,7 @@ def season_page(y):
     others = [s for s in seasons_all() if s != y]
     body.append("<p>Altre stagioni: " + " · ".join(f'<a href="stagione-{s}.html">{s}</a>' for s in others) + "</p>")
     desc = f"La stagione {y} del United Melagodo Championship: campioni, classifiche e tutte le partite dell'anno."
-    return page(f"stagione-{y}.html", title, desc, "\n".join(body), [("archivio.html", "Archivio")])
+    return page(f"stagione-{y}.html", title, desc, "\n".join(body), [("archivio.html", "Archivio")], banner="pagina-stagioni.jpg")
 
 
 # ---------- pagine dei giocatori ----------
@@ -531,7 +532,7 @@ def player_page(p):
     others = [q for q in CORE if q != p]
     body.append("<p>Gli altri giocatori: " + " · ".join(plink(q) for q in others) + "</p>")
     desc = f"{nm} nel United Melagodo Championship: titoli, statistiche per gioco e stagione, record e testa a testa con il gruppo MELAGODO."
-    return page(f"giocatore-{p}.html", nm, desc, "\n".join(body), [("archivio.html", "Archivio")])
+    return page(f"giocatore-{p}.html", nm, desc, "\n".join(body), [("archivio.html", "Archivio")], banner="banner-trofeo.jpg")
 
 
 def best_streak(p):
@@ -576,7 +577,7 @@ def archive_page():
         w = sum(1 for m in D["matches"] if p in winners(m))
         body.append(f"<li>{plink(p)}: {plural(n, 'partita', 'partite')}, {plural(w, 'vittoria', 'vittorie')}.</li>")
     body.append("</ul><h2>Da leggere</h2><ul><li><a href=\"regolamento.html\">Regolamento</a>: come si leggono i risultati e come si decide il campione.</li><li><a href=\"chi-siamo.html\">Chi siamo</a>: il gruppo MELAGODO e la storia del sito.</li></ul>")
-    return page("archivio.html", "Archivio", "Tutto lo storico del United Melagodo Championship: giochi, stagioni e giocatori del gruppo MELAGODO.", "\n".join(body))
+    return page("archivio.html", "Archivio", "Tutto lo storico del United Melagodo Championship: giochi, stagioni e giocatori del gruppo MELAGODO.", "\n".join(body), banner="pagina-archivio.jpg")
 
 
 # ---------- pagine scritte a mano ----------
@@ -601,7 +602,7 @@ def about_page():
 <h2>Chi cura il sito</h2>
 <p>UMC è un progetto amatoriale curato da Matteo, fan del gruppo, per la community di MELAGODO. Il sito non è collegato agli sviluppatori dei giochi citati. I nomi dei giochi appartengono ai rispettivi proprietari e i video restano dei canali che li hanno pubblicati: UMC rimanda sempre al video originale su YouTube.</p>
 <p>Hai trovato un risultato sbagliato o un video che manca? Scrivici: trovi come nella pagina <a href="contatti.html">contatti</a>.</p>"""
-    return page("chi-siamo.html", "Chi siamo", "Cos'è il United Melagodo Championship, chi sono i sette del gruppo MELAGODO e come vengono raccolti i risultati.", body)
+    return page("chi-siamo.html", "Chi siamo", "Cos'è il United Melagodo Championship, chi sono i sette del gruppo MELAGODO e come vengono raccolti i risultati.", body, banner="pagina-chi-siamo.jpg")
 
 
 def rules_page():
@@ -643,7 +644,7 @@ def rules_page():
 </ul>
 <h2>6. Correzioni</h2>
 <p>Se un risultato è sbagliato, lo correggiamo e le classifiche si ricalcolano da sole. Per segnalare un errore usa la pagina <a href="contatti.html">contatti</a>.</p>"""
-    return page("regolamento.html", "Regolamento", "Le regole del United Melagodo Championship: cosa conta come partita, come si leggono i risultati, come si decide il campione.", body)
+    return page("regolamento.html", "Regolamento", "Le regole del United Melagodo Championship: cosa conta come partita, come si leggono i risultati, come si decide il campione.", body, banner="pagina-regolamento.jpg")
 
 
 def contacts_page():
@@ -657,7 +658,7 @@ def contacts_page():
 <li><strong>Privacy e cookie</strong>: le informazioni sono nella pagina <a href="cookie.html">privacy e cookie</a>.</li>
 </ul>
 <p>Rispondiamo appena possibile. Ricorda che è un progetto amatoriale fatto nel tempo libero.</p>"""
-    return page("contatti.html", "Contatti", "Come contattare il United Melagodo Championship per segnalare un risultato, un video mancante o per il tuo account.", body)
+    return page("contatti.html", "Contatti", "Come contattare il United Melagodo Championship per segnalare un risultato, un video mancante o per il tuo account.", body, banner="pagina-contatti.jpg")
 
 
 def main():
