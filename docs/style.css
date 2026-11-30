@@ -587,3 +587,6 @@ body.sp { font-family: var(--font-body, system-ui, sans-serif); line-height: 1.6
 .home-about { max-width: 900px; }
 .home-about p { max-width: 75ch; }
 .home-about a { color: inherit; text-decoration-color: var(--flag, #d7263d); text-underline-offset: 2px; }
+.sp-banner { margin: 0 0 4px; border-radius: 12px; overflow: hidden; aspect-ratio: 16 / 6; background: #0b1020; box-shadow: 0 10px 30px rgba(0,0,0,.35); }
+.sp-banner img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 70% 55%; }
+@media (max-width: 600px) { .sp-banner { aspect-ratio: 16 / 8; border-radius: 10px; } }
