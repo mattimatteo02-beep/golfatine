@@ -119,7 +119,7 @@
           if (!NAME_RE.test(v)) { nameMsg.textContent = "Da 3 a 20 caratteri: lettere, numeri, punto e trattino basso."; return false; }
           const { data, error } = await sb.rpc("username_available", { p_name: v });
           if (error) { nameMsg.textContent = ""; return true; } // il controllo lo rifà comunque il database
-          nameMsg.textContent = data ? "Nome libero ✓" : "Nome già preso, scegline un altro.";
+          nameMsg.textContent = data ? "Nome libero ✓" : "Nome già preso o non consentito, scegline un altro.";
           return Boolean(data);
         };
         nameIn.addEventListener("change", check);
@@ -248,6 +248,7 @@
     onChange();
   };
   const nameError = (error) => error.code === "23505" ? "Nome già preso, scegline un altro."
+    : /nome_non_consentito/.test(error.message || "") ? "Questo nome non è consentito: scegline uno diverso."
     : error.code === "23514" ? "Da 3 a 20 caratteri: lettere, numeri, punto e trattino basso." : errText(error);
 
   // Gestione del profilo: nome, pallina, password, storico
