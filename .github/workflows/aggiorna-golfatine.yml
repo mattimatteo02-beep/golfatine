@@ -29,6 +29,8 @@ jobs:
         run: python3 scripts/check_new_videos.py
       - name: Rigenera i dati del sito (foglio + risultati dal pannello admin)
         run: python3 scripts/build_data.py
+      - name: Rigenera le pagine di testo (giochi, stagioni, giocatori) e la sitemap
+        run: python3 scripts/build_pages.py
       - name: Paga i pronostici (serve il secret SUPABASE_SECRET_KEY)
         continue-on-error: true
         env:
