@@ -222,7 +222,7 @@
   // Video da completare: appena usciti, senza risultato leggibile, o con la classifica a metà
   const candidates = [
     ...(D.pending || []).map((v) => ({ ...v, why: "appena uscita" })),
-    ...D.matches.filter((m) => m.game !== "uno" && m.results.some((r) => r.pos == null)).slice(0, 10).map((m) => ({ ...m, players: m.results.map((r) => r.p), why: "classifica incompleta" })),
+    ...D.matches.filter((m) => m.game !== "uno" && m.results.some((r) => r.pos == null && !r.dnf)).slice(0, 10).map((m) => ({ ...m, players: m.results.map((r) => r.p), why: "classifica incompleta" })),
     ...(D.unreadable || []).slice(0, 15).map((v) => ({ ...v, why: "senza risultato" })),
   ];
   $("r-maps").innerHTML = Object.keys(D.maps || {}).map((m) => `<option value="${esc(m)}">`).join("");

@@ -1,7 +1,7 @@
 // File generato da scripts/build_data.py: non modificarlo a mano.
 window.GOLFATINE = {
  "updated": "2026-12-01",
- "lastMatch": "2026-11-16",
+ "lastMatch": "2026-12-01",
  "players": {
   "dread": {
    "name": "Dread",
@@ -134,6 +134,53 @@ window.GOLFATINE = {
   }
  ],
  "matches": [
+  {
+   "id": "IJIwwUBSglE",
+   "date": "2026-12-01",
+   "season": 2026,
+   "game": "golf",
+   "channel": "Delux",
+   "title": "LA PRIMA GOLFATINA DOPO GTA VI. con Delux, Dread, Gabbo, Masseo & Rohn",
+   "url": "https://www.youtube.com/watch?v=IJIwwUBSglE",
+   "map": "Progetto Gabbines",
+   "par": 75,
+   "results": [
+    {
+     "p": "rohn",
+     "pos": 1,
+     "strokes": 101,
+     "hio": 1,
+     "toPar": 26
+    },
+    {
+     "p": "delux",
+     "pos": 2,
+     "strokes": 103,
+     "hio": 1,
+     "toPar": 28
+    },
+    {
+     "p": "dread",
+     "pos": 3,
+     "strokes": 118,
+     "hio": 0,
+     "toPar": 43
+    },
+    {
+     "p": "masseo",
+     "pos": 4,
+     "strokes": 136,
+     "hio": 1,
+     "toPar": 61
+    },
+    {
+     "p": "gabbo",
+     "pos": null,
+     "dnf": true
+    }
+   ],
+   "note": "tabellone finale letto dallo screenshot di Matteo (01/12); Gabbo crashato a metà partita: ritirato, non classificato"
+  },
   {
    "id": "3NAXV8HOZIM",
    "date": "2026-11-16",
@@ -15494,22 +15541,6 @@ window.GOLFATINE = {
  ],
  "pending": [
   {
-   "id": "IJIwwUBSglE",
-   "date": "2026-12-01",
-   "season": 2026,
-   "game": "golf",
-   "channel": "Delux",
-   "title": "LA PRIMA GOLFATINA DOPO GTA VI. con Delux, Dread, Gabbo, Masseo & Rohn",
-   "url": "https://www.youtube.com/watch?v=IJIwwUBSglE",
-   "players": [
-    "rohn",
-    "delux",
-    "gabbo",
-    "dread",
-    "masseo"
-   ]
-  },
-  {
    "id": "V_n0N6JUXAw",
    "date": "2026-11-18",
    "season": 2026,
@@ -16826,6 +16857,26 @@ window.GOLFATINE = {
    4,
    4,
    4,
+   4,
+   4,
+   3
+  ],
+  "Progetto Gabbines": [
+   3,
+   3,
+   3,
+   3,
+   6,
+   5,
+   4,
+   4,
+   4,
+   5,
+   4,
+   4,
+   5,
+   5,
+   6,
    4,
    4,
    3
