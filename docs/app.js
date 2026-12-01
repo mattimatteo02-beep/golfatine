@@ -98,8 +98,9 @@
     return `<ol class="res">` + rs.map((r) => {
       const extra = r.strokes != null
         ? `<span class="s">${r.strokes}</span><span class="tp">${r.toPar != null ? par(r.toPar) : ""}</span>`
+        : r.dnf ? `<span class="s"></span><span class="tp">ritirato</span>`
         : r.points != null ? `<span class="s">${r.points}</span><span class="tp">pt</span>` : `<span class="s"></span><span class="tp"></span>`;
-      const pos = r.pos == null ? "–" : r.pos;
+      const pos = r.pos == null ? (r.dnf ? "rit." : "–") : r.pos;
       const medal = { 1: "🥇", 2: "🥈", 3: "🥉" }[r.pos];
       return `<li class="${r.pos === 1 ? "win" : ""}" style="--pc:${color(r.p)}"><span class="p">${medal ? `<span class="medal" aria-label="${pos}">${medal}</span>` : pos}</span><span class="n ${guest(r.p) ? "guest" : ""}">${guest(r.p) ? "" : dot(r.p)}${esc(name(r.p))}${guest(r.p) ? " (ospite)" : ""}</span>${extra}</li>`;
     }).join("") + `</ol>`;
@@ -120,7 +121,7 @@
     const m = D.matches[0];
     // Video appena uscito, trovato in automatico, di cui manca ancora il risultato
     const fresh = (D.pending || []).filter((v) => v.date >= m.date);
-    const partial = m.results.some((r) => r.pos == null) && m.results.some((r) => r.pos === 1);
+    const partial = m.results.some((r) => r.pos == null && !r.dnf) && m.results.some((r) => r.pos === 1);
     $("last").innerHTML = fresh.map((v) => `<article class="last fresh">
       <a class="thumb" href="${esc(v.url)}" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/${esc(v.id)}/hqdefault.jpg" alt="" loading="lazy"></a>
       <div>

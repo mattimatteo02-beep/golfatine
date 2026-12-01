@@ -177,6 +177,9 @@ def main():
                 played = [h for h in holes if isinstance(h, (int, float))]
                 total = sum(played) if played else (g["totale_colpi"] if isinstance(g["totale_colpi"], (int, float)) else None)
                 res = {"p": g["giocatore_id"], "pos": g["posizione"]}
+                # ritirato (es. gioco crashato): ha giocato ma non è in classifica
+                if g["posizione"] is None and str(g["note"] or "").startswith("ritirato"):
+                    res["dnf"] = True
                 if not score_mode and total is not None:
                     res["strokes"] = int(total)
                     if played:
