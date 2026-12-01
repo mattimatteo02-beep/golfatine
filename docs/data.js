@@ -1,6 +1,6 @@
 // File generato da scripts/build_data.py: non modificarlo a mano.
 window.GOLFATINE = {
- "updated": "2026-11-21",
+ "updated": "2026-12-01",
  "lastMatch": "2026-11-16",
  "players": {
   "dread": {
@@ -15493,6 +15493,22 @@ window.GOLFATINE = {
   }
  ],
  "pending": [
+  {
+   "id": "IJIwwUBSglE",
+   "date": "2026-12-01",
+   "season": 2026,
+   "game": "golf",
+   "channel": "Delux",
+   "title": "LA PRIMA GOLFATINA DOPO GTA VI. con Delux, Dread, Gabbo, Masseo & Rohn",
+   "url": "https://www.youtube.com/watch?v=IJIwwUBSglE",
+   "players": [
+    "rohn",
+    "delux",
+    "gabbo",
+    "dread",
+    "masseo"
+   ]
+  },
   {
    "id": "V_n0N6JUXAw",
    "date": "2026-11-18",
