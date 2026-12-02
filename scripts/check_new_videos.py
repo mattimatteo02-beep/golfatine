@@ -25,6 +25,24 @@ PENDING_NOTE = "aggiunta in automatico"
 PUBLISHED = ROOT / "data" / "published.json"  # ora esatta di uscita di ogni video (serve ai pronostici)
 
 
+OTHER_GAMES = r"\bGTA\b|\bgolf|\bcorse\b|minecraft|fortnite|mario|trackmania|\bep\.?\s*\d|episodio"
+UNO_CONTEXT = (
+    r"^\W*UNO\b"                                  # titolo che inizia con UNO ("UNO CONIGLI RABBIOSI")
+    r"|\b(?i:a|ad|di|su|senza)\s+[\"'“]?UNO\b"    # "giocare ad UNO", "partita di UNO", "su UNO"
+    r"|[\"'“]UNO[\"'”]"                           # "UNO" tra virgolette
+    r"|\|\|\s*UNO\b"                               # "... || UNO @JTaz"
+    r"|\bUNO\s+(?i:no\s+mercy|flip|party|all\s+wild)"  # varianti del gioco
+)
+
+
+def is_uno(title):
+    """UNO solo con un contesto chiaro del gioco: la parola maiuscola da sola non basta
+    ("IN UNO STRIP CLUB" non è il gioco) e niente titoli che nominano altri giochi."""
+    if re.search(OTHER_GAMES, title, re.I):
+        return False
+    return bool(re.search(UNO_CONTEXT, title))  # "UNO" sempre maiuscolo: "uno" minuscolo è il numero
+
+
 def game_of(title):
     """Che gioco è, dal titolo. None se non è un video del campionato."""
     if re.search(r"battle\s*golf", title, re.I):
@@ -33,9 +51,7 @@ def game_of(title):
         return "Golf With Your Friends"
     if re.search(r"sdrogo\s*corse|ghsbr\s*corse", title, re.I):
         return "GTA V Online"
-    # maiuscolo: evita "uno" come numero; nei titoli tutti maiuscoli "IN UNO STRIP CLUB" non è il gioco,
-    # quindi niente UNO per le serie di GTA (es. "[GTA VI ep. 13]")
-    if re.search(r"\bUNO\b", title) and not re.search(r"\bGTA\b|\bep\.?\s*\d", title, re.I):
+    if is_uno(title):
         return "UNO"
     return None
 
