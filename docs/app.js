@@ -75,12 +75,12 @@
     $("hero-season").textContent = `Stagione ${CUR}`;
     const counted = D.matches.length;
     const seasons = new Set(D.matches.map((m) => m.game + m.season)).size;
-    const golfUnder = D.matches.reduce((n, m) => n + m.results.filter((r) => r.toPar != null && r.toPar < 0).length, 0);
+    const hio = D.matches.reduce((n, m) => n + m.results.reduce((k, r) => k + (r.hio || 0), 0), 0);
     $("kpis").innerHTML = [
       [counted, "partite"],
       [core.length, "giocatori"],
       [seasons, "stagioni"],
-      [golfUnder, "giri sotto il par"],
+      [hio, "hole in one"],
     ].map(([v, l]) => `<div><dt>${l}</dt><dd data-count="${v}">${v}</dd></div>`).join("");
 
     const st = standings("golf", CUR);

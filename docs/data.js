@@ -1496,6 +1496,18 @@ window.GOLFATINE = {
     {
      "p": "mollu",
      "pos": 1
+    },
+    {
+     "p": "jtaz",
+     "pos": null
+    },
+    {
+     "p": "delux",
+     "pos": null
+    },
+    {
+     "p": "rohn",
+     "pos": null
     }
    ],
    "note": "schermata LA VITTORIA VA A... MOLLU7 a 1690s. Classifica completa non letta (a 1680s punteggi parziali dopo bonus: ZUGOLO 2270, MOLLU7 2240, DOLBVX 2200, JROHN 1840, poi altri bonus). Alias dedotti per esclusione dal titolo: ZUGOLO=jtaz, DOLBVX=delux, JROHN=rohn; gioco di golf diverso da Golf With Your Friends: nel foglio Golf solo la posizione"
@@ -4962,7 +4974,7 @@ window.GOLFATINE = {
    "season": 2026,
    "game": "uno",
    "channel": "GaBBoDSQ",
-   "title": "UNO in COMPAGNIA ma siamo contro IL BOSS FINALE",
+   "title": "UNO in COMPAGNIA ma siamo contro IL BOSS FINALE ( e l'abbiamo sottovalutato )",
    "url": "https://www.youtube.com/watch?v=gDzSTVdnmJ0",
    "results": [
     {
@@ -6105,7 +6117,7 @@ window.GOLFATINE = {
    "season": 2026,
    "game": "uno",
    "channel": "GaBBoDSQ",
-   "title": "Abbiamo avuto il coraggio di giocare ad UNO e siamo riusciti a litigare",
+   "title": "Abbiamo avuto il coraggio di giocare ad UNO e siamo riusciti a litigare ( non è uno scherzo )",
    "url": "https://www.youtube.com/watch?v=v4F-AV5wefA",
    "results": [
     {
@@ -15589,18 +15601,6 @@ window.GOLFATINE = {
   }
  ],
  "pending": [
-  {
-   "id": "AC2qG4J6XNo",
-   "date": "2026-12-02",
-   "season": 2026,
-   "game": "uno",
-   "channel": "Delux",
-   "title": "LUCIA O JASON N*DI IN UNO STRIP CLUB?! [GTA VI ep. 13]",
-   "url": "https://www.youtube.com/watch?v=AC2qG4J6XNo",
-   "players": [
-    "delux"
-   ]
-  },
   {
    "id": "V_n0N6JUXAw",
    "date": "2026-11-18",
