@@ -14070,16 +14070,6 @@ window.GOLFATINE = {
    "note": "riga aggiunta (video non presente nel modello); risultato non leggibile: il video finisce durante una gara, senza tabellone finale"
   },
   {
-   "id": "f38uKJRIzss",
-   "date": "2026-06-23",
-   "season": 2026,
-   "game": "gta",
-   "channel": "Delux",
-   "title": "LE CORSE DI COMPLEANNO!!! WELCOME 2 ADDOBBOLAND! #32 con Delux, Dread, Rohn, Gabbo, IlMasseo & JTaz",
-   "url": "https://www.youtube.com/watch?v=f38uKJRIzss",
-   "note": "risultato non leggibile: alla fine la lista e' di modalita Cattura, non corse; nessun totale delle corse"
-  },
-  {
    "id": "9iVbiMgZjyQ",
    "date": "2026-06-12",
    "season": 2026,
@@ -14210,16 +14200,6 @@ window.GOLFATINE = {
    "note": "risultato non leggibile: il video finisce dopo la gara 1 di 2, nessun totale finale"
   },
   {
-   "id": "F9QM7W-ABCY",
-   "date": "2024-10-31",
-   "season": 2024,
-   "game": "gta",
-   "channel": "Delux Rewind",
-   "title": "LA BIBBIA DELL'ADDOBBO III | HALLOWEEN EDITION",
-   "url": "https://www.youtube.com/watch?v=F9QM7W-ABCY",
-   "note": "risultato non leggibile: stessa lista 'FORGIATORI' del video di Mollu xqRMbh6w_vU (altro punto di vista): contata una volta sola; il primo coperto dalla webcam e' Mollu, non Rohn"
-  },
-  {
    "id": "cSNaLHz2xyI",
    "date": "2024-10-16",
    "season": 2024,
@@ -14228,16 +14208,6 @@ window.GOLFATINE = {
    "title": "ADDOBBOLAND VOLUME II ft @StallionsTV @TheRealMarzaa @ilMasseo Zazzone, Manuxo e@KokeshiKaren",
    "url": "https://www.youtube.com/watch?v=cSNaLHz2xyI",
    "note": "risultato non leggibile: nessun tabellone finale negli ultimi 5 minuti"
-  },
-  {
-   "id": "JMDUdwqvmgw",
-   "date": "2024-09-25",
-   "season": 2024,
-   "game": "gta",
-   "channel": "Mollu",
-   "title": "MI HANNO FATTO QUITTARE LE SDROGO CORSE! w/ Blur Marza Masseo Gianko Fazz Manuuxo",
-   "url": "https://www.youtube.com/watch?v=JMDUdwqvmgw",
-   "note": "risultato non leggibile: deathmatch, non una gara"
   },
   {
    "id": "J_JJZ3dE6Qs",
@@ -14350,16 +14320,6 @@ window.GOLFATINE = {
    "note": "risultato non leggibile: nessun tabellone finale negli ultimi 5 minuti (go kart)"
   },
   {
-   "id": "mU-a2-PFGuc",
-   "date": "2022-11-07",
-   "season": 2022,
-   "game": "gta",
-   "channel": "Delux",
-   "title": "INDOVINA LA SOUNDTRACK dei VIDEOGIOCHI!! w/ @Dreadd @justrohn",
-   "url": "https://www.youtube.com/watch?v=mU-a2-PFGuc",
-   "note": "risultato non leggibile: non e' una corsa (quiz sulle colonne sonore)"
-  },
-  {
    "id": "O5nygh0UU5c",
    "date": "2022-10-19",
    "season": 2022,
@@ -14390,36 +14350,6 @@ window.GOLFATINE = {
    "note": "risultato non leggibile: nessun tabellone finale negli ultimi 5 minuti"
   },
   {
-   "id": "OVC-VbgS7XM",
-   "date": "2022-07-26",
-   "season": 2022,
-   "game": "gta",
-   "channel": "Delux Rewind",
-   "title": "ADDOBBOLAND su GTA V con i SUB !! || SUBDAY #2 pt.2/2",
-   "url": "https://www.youtube.com/watch?v=OVC-VbgS7XM",
-   "note": "risultato non leggibile: lobby pubblica con gli iscritti (Subday), nessun totale finale"
-  },
-  {
-   "id": "Bo8TPlZ9NG0",
-   "date": "2022-07-24",
-   "season": 2022,
-   "game": "gta",
-   "channel": "Delux Rewind",
-   "title": "ADDOBBOLAND su GTA V con i sub! || Subday #2  pt.1/2",
-   "url": "https://www.youtube.com/watch?v=Bo8TPlZ9NG0",
-   "note": "risultato non leggibile: lobby pubblica con gli iscritti (Subday), non e' una sfida del gruppo"
-  },
-  {
-   "id": "gccyd4rU4G4",
-   "date": "2022-07-10",
-   "season": 2022,
-   "game": "gta",
-   "channel": "Delux Rewind",
-   "title": "IL RITORNO di ADDOBBOLAND con i SUB! || SubDay GTA V",
-   "url": "https://www.youtube.com/watch?v=gccyd4rU4G4",
-   "note": "risultato non leggibile: lobby pubblica con gli iscritti (Subday), nessun totale finale"
-  },
-  {
    "id": "S14LHpqTZEQ",
    "date": "2022-06-01",
    "season": 2022,
@@ -14448,26 +14378,6 @@ window.GOLFATINE = {
    "title": "RITORNO DELLA GOLFATINA CHILL",
    "url": "https://www.youtube.com/watch?v=GWz7iL0TEfE",
    "note": "risultato non leggibile: lobby pubblica con molti giocatori, tabellone finale coperto da una scritta"
-  },
-  {
-   "id": "b3-Ty50ht1k",
-   "date": "2021-09-10",
-   "season": 2021,
-   "game": "golf",
-   "channel": "Delux",
-   "title": "I BLOOPERS della MINIGOLFATINA!!!",
-   "url": "https://www.youtube.com/watch?v=b3-Ty50ht1k",
-   "note": "risultato non leggibile: video di bloopers, nessuna partita completa"
-  },
-  {
-   "id": "fyHOWn5CWxg",
-   "date": "2021-08-06",
-   "season": 2021,
-   "game": "gta",
-   "channel": "Delux",
-   "title": "LOS BANDOLEROS - RACE WARS!!! #9",
-   "url": "https://www.youtube.com/watch?v=fyHOWn5CWxg",
-   "note": "riga aggiunta (video non presente nel modello); risultato non leggibile: gare di strada in roleplay, nessun tabellone a punti"
   },
   {
    "id": "tKWvG9tHO7A",
@@ -14580,16 +14490,6 @@ window.GOLFATINE = {
    "note": "risultato non leggibile: nessun tabellone finale negli ultimi 5 minuti"
   },
   {
-   "id": "YVXyEVh2Ta4",
-   "date": "2017-12-20",
-   "season": 2017,
-   "game": "gta",
-   "channel": "GaBBoDSQ",
-   "title": "GTAV - IL COLPO DELL'APOCALISSE - ATTO 2 w/ Dread Delux & Rohn -  GTAV Online",
-   "url": "https://www.youtube.com/watch?v=YVXyEVh2Ta4",
-   "note": "risultato non leggibile: colpo (rapina), non una gara"
-  },
-  {
    "id": "qEi6cop0EhM",
    "date": "2017-12-18",
    "season": 2017,
@@ -14598,16 +14498,6 @@ window.GOLFATINE = {
    "title": "LA BIBBIA DELL'ADDOBBO. WELCOME TO ADDOBBOLAND! #20 (SDROGO CORSE GTA 5) Rohn Dread Blur & co.",
    "url": "https://www.youtube.com/watch?v=qEi6cop0EhM",
    "note": "risultato non leggibile: solo la lobby prima dell'ultima gara negli ultimi 5 minuti"
-  },
-  {
-   "id": "hSMfyFgGcFU",
-   "date": "2017-12-13",
-   "season": 2017,
-   "game": "gta",
-   "channel": "GaBBoDSQ",
-   "title": "LA RAPINA PERFETTA w/Melagoodo - Grand Theft Auto V",
-   "url": "https://www.youtube.com/watch?v=hSMfyFgGcFU",
-   "note": "risultato non leggibile: rapina, non una gara"
   },
   {
    "id": "f2IcqIfFwaA",
@@ -14668,16 +14558,6 @@ window.GOLFATINE = {
    "title": "Le SDROGO CORSE più INSTABILI della STORIA",
    "url": "https://www.youtube.com/watch?v=rvY4kCPsf8w",
    "note": "risultato non leggibile: video non riproducibile (durata non disponibile, provato 2 volte)"
-  },
-  {
-   "id": "i0kdt5xuudc",
-   "date": "2017-08-02",
-   "season": 2017,
-   "game": "gta",
-   "channel": "JTaz",
-   "title": "Jimmy & Mollu - DUE DISINNESCATORI PROVETTI! 💣",
-   "url": "https://www.youtube.com/watch?v=i0kdt5xuudc",
-   "note": "risultato non leggibile: non e' una Sdrogo Corsa (gioco di disinnesco bombe)"
   },
   {
    "id": "jZ-GHD8wBf0",
@@ -14748,16 +14628,6 @@ window.GOLFATINE = {
    "title": "SDROGO CORSE TRAP",
    "url": "https://www.youtube.com/watch?v=dFfV-iCKTM8",
    "note": "risultato non leggibile: video non riproducibile (durata non disponibile, provato 2 volte)"
-  },
-  {
-   "id": "KabkkT5aGxc",
-   "date": "2017-05-08",
-   "season": 2017,
-   "game": "gta",
-   "channel": "JTaz",
-   "title": "COME HO CONOSCIUTO MELAGOODO? | Q&A #1",
-   "url": "https://www.youtube.com/watch?v=KabkkT5aGxc",
-   "note": "risultato non leggibile: Q&A, non una gara"
   },
   {
    "id": "x6ELJwiSz8w",
@@ -14920,16 +14790,6 @@ window.GOLFATINE = {
    "note": "risultato non leggibile: nessun tabellone finale negli ultimi 5 minuti"
   },
   {
-   "id": "8Fwb73On2Vc",
-   "date": "2016-11-19",
-   "season": 2016,
-   "game": "gta",
-   "channel": "GaBBoDSQ",
-   "title": "SDROGO CORSE CON LE MOTO DI TRON",
-   "url": "https://www.youtube.com/watch?v=8Fwb73On2Vc",
-   "note": "risultato non leggibile: deathmatch, non una gara"
-  },
-  {
    "id": "Qrvm1j_z-eY",
    "date": "2016-10-24",
    "season": 2016,
@@ -14938,16 +14798,6 @@ window.GOLFATINE = {
    "title": "SDROGO CORSE COATTE",
    "url": "https://www.youtube.com/watch?v=Qrvm1j_z-eY",
    "note": "risultato non leggibile: nessun tabellone finale negli ultimi 5 minuti"
-  },
-  {
-   "id": "iSDB1WpG0T4",
-   "date": "2016-10-21",
-   "season": 2016,
-   "game": "gta",
-   "channel": "Just RoHn",
-   "title": "LE SDROGO \"HORIZON\" CORSE! w/Gabbo,Johnny,Zamp",
-   "url": "https://www.youtube.com/watch?v=iSDB1WpG0T4",
-   "note": "risultato non leggibile: nessun tabellone finale negli ultimi 5 minuti (Forza Horizon?)"
   },
   {
    "id": "bZ2hVUdlh-Y",
@@ -15218,386 +15068,6 @@ window.GOLFATINE = {
    "title": "LE SMARTINE MALEDETTE | Sdrogo Corse",
    "url": "https://www.youtube.com/watch?v=yGv4WYrchY0",
    "note": "risultato non leggibile: nessun tabellone finale negli ultimi 5 minuti"
-  },
-  {
-   "id": "UHOYQjj-QZg",
-   "date": "2015-12-29",
-   "season": 2015,
-   "game": "gta",
-   "channel": "Dread",
-   "title": "Sdrogo Corse | Speciale di FINE ANNO",
-   "url": "https://www.youtube.com/watch?v=UHOYQjj-QZg",
-   "note": "risultato non disponibile"
-  },
-  {
-   "id": "4rMjSw8KEAo",
-   "date": "2015-12-25",
-   "season": 2015,
-   "game": "gta",
-   "channel": "JTaz",
-   "title": "GTA V - SDROGO CORSE w/Blur, Jet Ermine & Monoryth",
-   "url": "https://www.youtube.com/watch?v=4rMjSw8KEAo",
-   "note": "risultato non disponibile"
-  },
-  {
-   "id": "T1LTb7TTJtQ",
-   "date": "2015-12-21",
-   "season": 2015,
-   "game": "gta",
-   "channel": "GaBBoDSQ",
-   "title": "SDROGO CORSE con Ciccio, Anima, Rohn e Klaus",
-   "url": "https://www.youtube.com/watch?v=T1LTb7TTJtQ",
-   "note": "risultato non disponibile"
-  },
-  {
-   "id": "9P0hnh9RfXo",
-   "date": "2015-12-09",
-   "season": 2015,
-   "game": "gta",
-   "channel": "Dread",
-   "title": "CAPRIOLE FOLLI | Sdrogo Corse",
-   "url": "https://www.youtube.com/watch?v=9P0hnh9RfXo",
-   "note": "risultato non disponibile"
-  },
-  {
-   "id": "T5vNG_PArmA",
-   "date": "2015-11-19",
-   "season": 2015,
-   "game": "gta",
-   "channel": "Dread",
-   "title": "Moto Volanti | Sdrogo Corse",
-   "url": "https://www.youtube.com/watch?v=T5vNG_PArmA",
-   "note": "risultato non disponibile"
-  },
-  {
-   "id": "bw8Fp52I_O8",
-   "date": "2015-11-07",
-   "season": 2015,
-   "game": "gta",
-   "channel": "Dread",
-   "title": "TESTACODA VOLANTI | SDVOGO COVSE",
-   "url": "https://www.youtube.com/watch?v=bw8Fp52I_O8",
-   "note": "risultato non disponibile"
-  },
-  {
-   "id": "cwyTl_ARjPQ",
-   "date": "2015-10-29",
-   "season": 2015,
-   "game": "gta",
-   "channel": "JTaz",
-   "title": "SDROGO E DELIRIO!! | @GamesWeek w/Melagoodo",
-   "url": "https://www.youtube.com/watch?v=cwyTl_ARjPQ",
-   "note": "risultato non disponibile"
-  },
-  {
-   "id": "OgPOVPAAmj0",
-   "date": "2015-09-24",
-   "season": 2015,
-   "game": "gta",
-   "channel": "Dread",
-   "title": "GTA V | SDROGO CORSE - Frax è morto",
-   "url": "https://www.youtube.com/watch?v=OgPOVPAAmj0",
-   "note": "risultato non disponibile"
-  },
-  {
-   "id": "Zs0nOGFM-Mo",
-   "date": "2015-08-05",
-   "season": 2015,
-   "game": "gta",
-   "channel": "Delux",
-   "title": "LE SDVOGO COVSE! pt. 2 (GTA 5 online)",
-   "url": "https://www.youtube.com/watch?v=Zs0nOGFM-Mo",
-   "note": "risultato non disponibile"
-  },
-  {
-   "id": "7pKBjTwu2xw",
-   "date": "2015-07-25",
-   "season": 2015,
-   "game": "gta",
-   "channel": "Delux",
-   "title": "LE SDVOGO COVSE! (GTA 5 online)",
-   "url": "https://www.youtube.com/watch?v=7pKBjTwu2xw",
-   "note": "risultato non disponibile"
-  },
-  {
-   "id": "HDYk3wjdbYU",
-   "date": "2015-07-19",
-   "season": 2015,
-   "game": "gta",
-   "channel": "Dread",
-   "title": "SALTI MORTALI w/Gabbo - Rohn - Frax",
-   "url": "https://www.youtube.com/watch?v=HDYk3wjdbYU",
-   "note": "risultato non disponibile"
-  },
-  {
-   "id": "Tr4-sruATEE",
-   "date": "2015-07-09",
-   "season": 2015,
-   "game": "gta",
-   "channel": "Dread",
-   "title": "LE CORSE PIÙ PAZZE DEL MONDO w/Gabbo - Rohn - Frax - JK",
-   "url": "https://www.youtube.com/watch?v=Tr4-sruATEE",
-   "note": "risultato non disponibile"
-  },
-  {
-   "id": "xGjnMW2s6NU",
-   "date": "2015-07-05",
-   "season": 2015,
-   "game": "gta",
-   "channel": "Dread",
-   "title": "PERCORSI MALATI w/Gabbo - Rohn - Frax",
-   "url": "https://www.youtube.com/watch?v=xGjnMW2s6NU",
-   "note": "risultato non disponibile"
-  },
-  {
-   "id": "KDR0Fx_geHs",
-   "date": "2015-06-29",
-   "season": 2015,
-   "game": "gta",
-   "channel": "Delux",
-   "title": "SDROGO CORSE EPICHE! (GTA 5 Online)",
-   "url": "https://www.youtube.com/watch?v=KDR0Fx_geHs",
-   "note": "risultato non disponibile"
-  },
-  {
-   "id": "bVPMfCQvAkI",
-   "date": "2015-06-27",
-   "season": 2015,
-   "game": "gta",
-   "channel": "Just RoHn",
-   "title": "Le KARAO-CORSE #3 w/Gabbo | \"BRAVO, ma per me è NO!\" [EPIC]",
-   "url": "https://www.youtube.com/watch?v=bVPMfCQvAkI",
-   "note": "risultato non disponibile"
-  },
-  {
-   "id": "1TVq2muIc6Y",
-   "date": "2015-06-01",
-   "season": 2015,
-   "game": "gta",
-   "channel": "Just RoHn",
-   "title": "Le KARAO-CORSE #2 - GTA V | \"DREAD HA L'X-FACTOR!\"",
-   "url": "https://www.youtube.com/watch?v=1TVq2muIc6Y",
-   "note": "risultato non disponibile"
-  },
-  {
-   "id": "B9n9YHWilDI",
-   "date": "2015-05-11",
-   "season": 2015,
-   "game": "gta",
-   "channel": "Just RoHn",
-   "title": "\"IL GRANDE COLPO FINALE!\" - GTA V: Heists - Rapina in Banca w/Dread,Johnny,Gabbo",
-   "url": "https://www.youtube.com/watch?v=B9n9YHWilDI",
-   "note": "risultato non disponibile"
-  },
-  {
-   "id": "EFpUlCT8vFA",
-   "date": "2015-05-09",
-   "season": 2015,
-   "game": "gta",
-   "channel": "GaBBoDSQ",
-   "title": "SDROGO CORSE - ORGASMI SU GTA",
-   "url": "https://www.youtube.com/watch?v=EFpUlCT8vFA",
-   "note": "risultato non disponibile"
-  },
-  {
-   "id": "IXV1E-D6b-o",
-   "date": "2015-05-07",
-   "season": 2015,
-   "game": "gta",
-   "channel": "Just RoHn",
-   "title": "GTA V: RAPINE! - \"La Sdrogo Rapina in BANCA!\" #2 w/Dread,Johnny,Gabbo",
-   "url": "https://www.youtube.com/watch?v=IXV1E-D6b-o",
-   "note": "risultato non disponibile"
-  },
-  {
-   "id": "2vKdTZVQ_1M",
-   "date": "2015-05-05",
-   "season": 2015,
-   "game": "gta",
-   "channel": "Just RoHn",
-   "title": "GTA V: RAPINE! - \"La Sdrogo Rapina in BANCA!\" #1 w/Dread,Johnny,Gabbo",
-   "url": "https://www.youtube.com/watch?v=2vKdTZVQ_1M",
-   "note": "risultato non disponibile"
-  },
-  {
-   "id": "8sTgiZs_Pyo",
-   "date": "2015-05-02",
-   "season": 2015,
-   "game": "gta",
-   "channel": "Dread",
-   "title": "ESPLOSIONI RANDOM w/Rohn - Frax - Delux",
-   "url": "https://www.youtube.com/watch?v=8sTgiZs_Pyo",
-   "note": "risultato non disponibile"
-  },
-  {
-   "id": "NzVZGgsGEgM",
-   "date": "2015-04-25",
-   "season": 2015,
-   "game": "gta",
-   "channel": "GaBBoDSQ",
-   "title": "DEATHMATCH SU GTA V - JK, Rohn, Frax, GaBBo, Dread",
-   "url": "https://www.youtube.com/watch?v=NzVZGgsGEgM",
-   "note": "risultato non disponibile"
-  },
-  {
-   "id": "yHE2R9eUeBU",
-   "date": "2015-04-24",
-   "season": 2015,
-   "game": "gta",
-   "channel": "Dread",
-   "title": "Esplosioni VOLANTI w/ Rohn - JK - Gabbo - Frax",
-   "url": "https://www.youtube.com/watch?v=yHE2R9eUeBU",
-   "note": "risultato non disponibile"
-  },
-  {
-   "id": "YAkDpVI-ifE",
-   "date": "2015-04-24",
-   "season": 2015,
-   "game": "gta",
-   "channel": "Just RoHn",
-   "title": "\"Il Colpo Finale!\" | GTA V: RAPINE! - La Droga di Trevor w/Johnny,Gabbo & Dread",
-   "url": "https://www.youtube.com/watch?v=YAkDpVI-ifE",
-   "note": "risultato non disponibile"
-  },
-  {
-   "id": "QyPh5FXxXvA",
-   "date": "2015-04-22",
-   "season": 2015,
-   "game": "gta",
-   "channel": "Just RoHn",
-   "title": "GTA V: RAPINE! - \"La Droga di Trevor!\" #2 w/Johnny, Dread & Gabbo",
-   "url": "https://www.youtube.com/watch?v=QyPh5FXxXvA",
-   "note": "risultato non disponibile"
-  },
-  {
-   "id": "OEwCYePTWHs",
-   "date": "2015-04-20",
-   "season": 2015,
-   "game": "gta",
-   "channel": "Just RoHn",
-   "title": "GTA V: RAPINE! - \"La Droga di Trevor!\" #1 w/Johnny, Dread & Gabbo",
-   "url": "https://www.youtube.com/watch?v=OEwCYePTWHs",
-   "note": "risultato non disponibile"
-  },
-  {
-   "id": "11JQj_UUbkQ",
-   "date": "2015-04-17",
-   "season": 2015,
-   "game": "gta",
-   "channel": "Dread",
-   "title": "Acrobazie FOLLI w/ Rohn - JK - Gabbo - Frax",
-   "url": "https://www.youtube.com/watch?v=11JQj_UUbkQ",
-   "note": "risultato non disponibile"
-  },
-  {
-   "id": "gTgu8j3l1RY",
-   "date": "2015-04-04",
-   "season": 2015,
-   "game": "gta",
-   "channel": "Dread",
-   "title": "SALTI ESTREMI w/Rohn - Frax - Delux",
-   "url": "https://www.youtube.com/watch?v=gTgu8j3l1RY",
-   "note": "risultato non disponibile"
-  },
-  {
-   "id": "3iRKf8VV-EQ",
-   "date": "2015-03-29",
-   "season": 2015,
-   "game": "gta",
-   "channel": "Just RoHn",
-   "title": "GTA V: RAPINE! - Lo Sdrogo Laboratorio #1 w/Dread, Johnny, Gabbo",
-   "url": "https://www.youtube.com/watch?v=3iRKf8VV-EQ",
-   "note": "risultato non disponibile"
-  },
-  {
-   "id": "7-YENl-3hjw",
-   "date": "2015-03-26",
-   "season": 2015,
-   "game": "gta",
-   "channel": "Dread",
-   "title": "PERCORSI IMPOSSIBILI w/Gabbo - Rohn - Frax - Delux",
-   "url": "https://www.youtube.com/watch?v=7-YENl-3hjw",
-   "note": "risultato non disponibile"
-  },
-  {
-   "id": "y9WJOQxA9pI",
-   "date": "2015-03-20",
-   "season": 2015,
-   "game": "gta",
-   "channel": "Dread",
-   "title": "Il LOOP della morte w/Rohn - Frax - Delux",
-   "url": "https://www.youtube.com/watch?v=y9WJOQxA9pI",
-   "note": "risultato non disponibile"
-  },
-  {
-   "id": "3LnU6la29C4",
-   "date": "2015-03-19",
-   "season": 2015,
-   "game": "gta",
-   "channel": "GaBBoDSQ",
-   "title": "SDROGO CORSE - TUTTI CONTRO ROHN!",
-   "url": "https://www.youtube.com/watch?v=3LnU6la29C4",
-   "note": "risultato non disponibile"
-  },
-  {
-   "id": "29NtrGRwtvI",
-   "date": "2015-03-16",
-   "season": 2015,
-   "game": "gta",
-   "channel": "Dread",
-   "title": "GTA V | Uno schianto dopo l'altro! w/Gabbo, Rohn, Johnny Creek",
-   "url": "https://www.youtube.com/watch?v=29NtrGRwtvI",
-   "note": "risultato non disponibile"
-  },
-  {
-   "id": "Rwa-yBSYHB4",
-   "date": "2015-03-12",
-   "season": 2015,
-   "game": "gta",
-   "channel": "GaBBoDSQ",
-   "title": "GTAV - ROHN E GABBO NELLA RAPINA PERFETTA",
-   "url": "https://www.youtube.com/watch?v=Rwa-yBSYHB4",
-   "note": "risultato non disponibile"
-  },
-  {
-   "id": "XFLF5o2JaSk",
-   "date": "2015-03-12",
-   "season": 2015,
-   "game": "gta",
-   "channel": "Just RoHn",
-   "title": "GTA V: RAPINE! | La Sdrogo Evasione w/Johnny,Gabbo & Dread - #1",
-   "url": "https://www.youtube.com/watch?v=XFLF5o2JaSk",
-   "note": "risultato non disponibile"
-  },
-  {
-   "id": "G2c-7Za1Dq4",
-   "date": "2015-03-06",
-   "season": 2015,
-   "game": "gta",
-   "channel": "Dread",
-   "title": "GTA V | GARE IMPOSSIBILI w/Gabbo, Rohn, Frax, Delux",
-   "url": "https://www.youtube.com/watch?v=G2c-7Za1Dq4",
-   "note": "risultato non disponibile"
-  },
-  {
-   "id": "zCZXN4jMbsM",
-   "date": "2015-02-21",
-   "season": 2015,
-   "game": "gta",
-   "channel": "GaBBoDSQ",
-   "title": "ROYAL RUMBLE NEI CIELI w/ Delux Rohn Joker & Anima - GTAV ONLINE",
-   "url": "https://www.youtube.com/watch?v=zCZXN4jMbsM",
-   "note": "risultato non disponibile"
-  },
-  {
-   "id": "jTk1So9XZxE",
-   "date": "2015-02-05",
-   "season": 2015,
-   "game": "gta",
-   "channel": "Dread",
-   "title": "GTA V | SDROGO CORSE w/Melagoodo",
-   "url": "https://www.youtube.com/watch?v=jTk1So9XZxE",
-   "note": "risultato non disponibile"
   }
  ],
  "pending": [

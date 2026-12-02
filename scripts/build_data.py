@@ -150,6 +150,9 @@ def main():
         if not game:
             continue
         date = str(r["data"])[:10]
+        # Sdrogo Corse: si contano solo i video dal 1° gennaio 2016 (regolamento)
+        if game["id"] == "gta" and date < "2016-01-01":
+            continue
         base = {
             "id": r["video_id"],
             "date": date,
