@@ -1,6 +1,6 @@
 // File generato da scripts/build_data.py: non modificarlo a mano.
 window.GOLFATINE = {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "lastMatch": "2026-12-01",
  "players": {
   "dread": {
@@ -15540,6 +15540,34 @@ window.GOLFATINE = {
   }
  ],
  "pending": [
+  {
+   "id": "AC2qG4J6XNo",
+   "date": "2026-12-02",
+   "season": 2026,
+   "game": "uno",
+   "channel": "Delux",
+   "title": "LUCIA O JASON N*DI IN UNO STRIP CLUB?! [GTA VI ep. 13]",
+   "url": "https://www.youtube.com/watch?v=AC2qG4J6XNo",
+   "players": [
+    "delux"
+   ]
+  },
+  {
+   "id": "MTPjDIrv5pE",
+   "date": "2026-12-02",
+   "season": 2026,
+   "game": "golf",
+   "channel": "Around Dread",
+   "title": "SUPER SDROGO GOLFATINA PAZZA MALATA AIUTATECI con Dread, Rohn, Gabbo, Masseo, Delux",
+   "url": "https://www.youtube.com/watch?v=MTPjDIrv5pE",
+   "players": [
+    "rohn",
+    "delux",
+    "gabbo",
+    "dread",
+    "masseo"
+   ]
+  },
   {
    "id": "V_n0N6JUXAw",
    "date": "2026-11-18",
