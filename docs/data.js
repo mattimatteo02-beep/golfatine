@@ -1,7 +1,7 @@
 // File generato da scripts/build_data.py: non modificarlo a mano.
 window.GOLFATINE = {
  "updated": "2026-12-02",
- "lastMatch": "2026-12-01",
+ "lastMatch": "2026-12-02",
  "players": {
   "dread": {
    "name": "Dread",
@@ -134,6 +134,55 @@ window.GOLFATINE = {
   }
  ],
  "matches": [
+  {
+   "id": "MTPjDIrv5pE",
+   "date": "2026-12-02",
+   "season": 2026,
+   "game": "golf",
+   "channel": "Around Dread",
+   "title": "SUPER SDROGO GOLFATINA PAZZA MALATA AIUTATECI con Dread, Rohn, Gabbo, Masseo, Delux",
+   "url": "https://www.youtube.com/watch?v=MTPjDIrv5pE",
+   "map": "Gnome Cavern's",
+   "par": 70,
+   "results": [
+    {
+     "p": "rohn",
+     "pos": 1,
+     "strokes": 58,
+     "hio": 1,
+     "toPar": -12
+    },
+    {
+     "p": "masseo",
+     "pos": 2,
+     "strokes": 63,
+     "hio": 2,
+     "toPar": -7
+    },
+    {
+     "p": "delux",
+     "pos": 3,
+     "strokes": 69,
+     "hio": 2,
+     "toPar": -1
+    },
+    {
+     "p": "gabbo",
+     "pos": 4,
+     "strokes": 70,
+     "hio": 4,
+     "toPar": 0
+    },
+    {
+     "p": "dread",
+     "pos": 5,
+     "strokes": 76,
+     "hio": 2,
+     "toPar": 6
+    }
+   ],
+   "note": "tabellone finale letto dallo screenshot di Matteo (02/12)"
+  },
   {
    "id": "IJIwwUBSglE",
    "date": "2026-12-01",
@@ -15553,22 +15602,6 @@ window.GOLFATINE = {
    ]
   },
   {
-   "id": "MTPjDIrv5pE",
-   "date": "2026-12-02",
-   "season": 2026,
-   "game": "golf",
-   "channel": "Around Dread",
-   "title": "SUPER SDROGO GOLFATINA PAZZA MALATA AIUTATECI con Dread, Rohn, Gabbo, Masseo, Delux",
-   "url": "https://www.youtube.com/watch?v=MTPjDIrv5pE",
-   "players": [
-    "rohn",
-    "delux",
-    "gabbo",
-    "dread",
-    "masseo"
-   ]
-  },
-  {
    "id": "V_n0N6JUXAw",
    "date": "2026-11-18",
    "season": 2026,
@@ -16228,6 +16261,26 @@ window.GOLFATINE = {
    5,
    5,
    5
+  ],
+  "Gnome Cavern's": [
+   5,
+   6,
+   5,
+   4,
+   4,
+   5,
+   4,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   4,
+   3,
+   5,
+   4
   ],
   "Golf With Your Ghouls": [
    2,
