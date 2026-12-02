@@ -33,7 +33,9 @@ def game_of(title):
         return "Golf With Your Friends"
     if re.search(r"sdrogo\s*corse|ghsbr\s*corse", title, re.I):
         return "GTA V Online"
-    if re.search(r"\bUNO\b", title):  # maiuscolo: evita "uno" come numero
+    # maiuscolo: evita "uno" come numero; nei titoli tutti maiuscoli "IN UNO STRIP CLUB" non è il gioco,
+    # quindi niente UNO per le serie di GTA (es. "[GTA VI ep. 13]")
+    if re.search(r"\bUNO\b", title) and not re.search(r"\bGTA\b|\bep\.?\s*\d", title, re.I):
         return "UNO"
     return None
 
