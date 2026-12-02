@@ -683,6 +683,22 @@ def main():
           "".join(f"  <url><loc>https://umc-melagodo.com/{u}</loc></url>\n" for u in urls) + "</urlset>\n")
     (DOCS / "sitemap.xml").write_text(sm, encoding="utf-8")
     print(f"{len(out)} pagine generate, sitemap con {len(urls)} indirizzi")
+    bust_cache()
+
+
+def bust_cache():
+    """Mette in ogni pagina ?v=<impronta del file> per js e css: quando un file cambia, il browser
+    scarica subito quello nuovo invece di tenere la copia vecchia in cache (es. data.js)."""
+    import hashlib
+    ver = {}
+    for f in list(DOCS.glob("*.js")) + list(DOCS.glob("*.css")):
+        ver[f.name] = hashlib.sha1(f.read_bytes()).hexdigest()[:10]
+    rx = re.compile(r'((?:src|href)=")([A-Za-z0-9_.-]+\.(?:js|css))(?:\?v=[^"]*)?(")')
+    for f in DOCS.glob("*.html"):
+        old = f.read_text(encoding="utf-8")
+        new = rx.sub(lambda m: m.group(1) + m.group(2) + (f"?v={ver[m.group(2)]}" if m.group(2) in ver else "") + m.group(3), old)
+        if new != old:
+            f.write_text(new, encoding="utf-8")
 
 
 if __name__ == "__main__":
