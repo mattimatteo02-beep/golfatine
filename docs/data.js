@@ -15088,18 +15088,6 @@ window.GOLFATINE = {
    ]
   },
   {
-   "id": "5-ZzOzhU0Lk",
-   "date": "2026-12-04",
-   "season": 2026,
-   "game": "golf",
-   "channel": "GaBBoDSQ",
-   "title": "SDROGO GOLFATINA MA SU GTAVI",
-   "url": "https://www.youtube.com/watch?v=5-ZzOzhU0Lk",
-   "players": [
-    "gabbo"
-   ]
-  },
-  {
    "id": "V_n0N6JUXAw",
    "date": "2026-11-18",
    "season": 2026,
@@ -15108,7 +15096,11 @@ window.GOLFATINE = {
    "title": "LE ULTIME E INCREDIBILI SDROGO CORSE prima DI GTAVI",
    "url": "https://www.youtube.com/watch?v=V_n0N6JUXAw",
    "players": [
-    "gabbo"
+    "gabbo",
+    "rohn",
+    "delux",
+    "dread",
+    "mollu"
    ]
   },
   {
@@ -15135,7 +15127,9 @@ window.GOLFATINE = {
    "title": "GOLFATINA nella FORESTA MELAGOODO...MA ROHN TIRA SEMPRE PER PRIMO! ⛳",
    "url": "https://www.youtube.com/watch?v=8PZBEmiMTQ8",
    "players": [
-    "rohn"
+    "rohn",
+    "delux",
+    "gabbo"
    ]
   },
   {
