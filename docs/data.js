@@ -1,6 +1,6 @@
 // File generato da scripts/build_data.py: non modificarlo a mano.
 window.GOLFATINE = {
- "updated": "2026-12-02",
+ "updated": "2026-12-04",
  "lastMatch": "2026-12-02",
  "players": {
   "dread": {
@@ -15071,6 +15071,34 @@ window.GOLFATINE = {
   }
  ],
  "pending": [
+  {
+   "id": "xri6CeM11i4",
+   "date": "2026-12-04",
+   "season": 2026,
+   "game": "golf",
+   "channel": "Just Rohn JR",
+   "title": "GOLFATINA IMPOSSIBILE! PERDIAMO LA SANITA' MENTALE w/ROHN, DREAD, GABBO, DELUX e il MASSEO ⛳",
+   "url": "https://www.youtube.com/watch?v=xri6CeM11i4",
+   "players": [
+    "rohn",
+    "delux",
+    "gabbo",
+    "dread",
+    "masseo"
+   ]
+  },
+  {
+   "id": "5-ZzOzhU0Lk",
+   "date": "2026-12-04",
+   "season": 2026,
+   "game": "golf",
+   "channel": "GaBBoDSQ",
+   "title": "SDROGO GOLFATINA MA SU GTAVI",
+   "url": "https://www.youtube.com/watch?v=5-ZzOzhU0Lk",
+   "players": [
+    "gabbo"
+   ]
+  },
   {
    "id": "V_n0N6JUXAw",
    "date": "2026-11-18",
