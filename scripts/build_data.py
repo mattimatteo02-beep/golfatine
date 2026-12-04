@@ -229,7 +229,10 @@ def main():
             results = [{"p": p, "pos": 1 if p in winners else None} for p in parts]
 
         if not results and str(r["note"] or "").startswith("aggiunta in automatico"):
-            pending.append({**base, "players": ids(r["partecipanti"])})
+            # regola di Matteo: un video con meno di 2 membri del gruppo non va MAI sul sito
+            pl = [x for x in ids(r["partecipanti"]) if x in players]
+            if len(set(pl)) >= 2:
+                pending.append({**base, "players": pl})
             continue
         if not results:
             unreadable.append({**base, "note": r["note"] or "risultato non disponibile"})

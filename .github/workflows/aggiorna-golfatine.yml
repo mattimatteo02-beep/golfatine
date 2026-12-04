@@ -40,7 +40,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          git add -A data/golfatine.xlsx data/published.json docs/
+          git add -A data/golfatine.xlsx data/published.json data/da_verificare.md docs/
           if git diff --cached --quiet; then echo "Niente di nuovo"; exit 0; fi
           git config user.name "golfatine-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
