@@ -112,7 +112,7 @@
     if (m.par) bits.push(`par ${m.par}`);
     if (m.format === "punti") bits.push("modalità a punti");
     if (m.format === "squadre") bits.push("a squadre");
-    if (m.game === "uno") bits.push("conta solo il vincitore");
+    if (GAME[m.game] && GAME[m.game].mode === "vincitore") bits.push("conta solo il vincitore");
     if (m.list) bits.push(`elenco “${esc(m.list)}”`);
     return bits.join(" · ");
   }
@@ -148,7 +148,7 @@
     document.body.dataset.game = state.game;
     $("game-seg").innerHTML = D.games.map((g) => `<button type="button" role="tab" aria-selected="${g.id === state.game}" data-g="${g.id}">${esc(g.short)}</button>`).join("");
     const seasons = GAME[state.game].seasons;
-    if (state.season !== "all" && !seasons.includes(state.season)) state.season = seasons[0];
+    if (state.season !== "all" && !seasons.includes(state.season)) state.season = seasons.length ? seasons[0] : "all";
     $("season-sel").innerHTML = seasons.map((s) => `<option value="${s}">${seasonLabel(s)}</option>`).join("") + `<option value="all">Di sempre</option>`;
     $("season-sel").value = String(state.season);
   }
@@ -162,7 +162,7 @@
     $("gb-name").textContent = g.name; $("gb-season").textContent = season == null ? "Tutte le stagioni" : `Stagione ${season}${season === CUR ? " · in corso" : ""}`;
     const gb = document.querySelector(".game-banner"); gb.classList.remove("swap"); void gb.offsetWidth; gb.classList.add("swap");
     $("table-note").textContent = `${g.name}, ${season == null ? "tutte le stagioni" : "stagione " + season}: ${st.matches} partite.` +
-      (st.byPos ? "" : " Per UNO conta solo il vincitore del video, quindi podi e posizione media non ci sono.") +
+      (st.byPos ? "" : ` Per ${g.short} conta solo il vincitore del video, quindi podi e posizione media non ci sono.`) +
       (gta ? " Ogni video è un elenco di gare: vince chi chiude primo l'elenco. A pari vittorie contano le singole gare vinte." : "");
     const head = ["Pos", "Giocatore", "Partite", "Vittorie", "% vittorie"].concat(st.byPos ? ["Podi", "Pos. media"] : []).concat(golf ? ["Media vs par", "Hole in one"] : []).concat(gta ? ["Gare vinte"] : []);
     let prev = null, rank = 0;
@@ -201,7 +201,7 @@
     renderGameSeg(); renderTable();
     $("game-seg").addEventListener("click", (e) => {
       const b = e.target.closest("button[data-g]"); if (!b) return;
-      state.game = b.dataset.g; renderGameSeg(); renderTable();
+      state.game = b.dataset.g; state.season = CUR; renderGameSeg(); renderTable();
     });
     $("season-sel").addEventListener("change", (e) => { state.season = e.target.value === "all" ? "all" : Number(e.target.value); renderTable(); });
   }
@@ -209,6 +209,7 @@
   // ---------- albo d'oro ----------
   function renderAlbo() {
     $("albo-list").innerHTML = D.games.map((g) => `<div class="albo-game"><h3>${esc(g.name)}</h3><ol>` +
+      (g.seasons.length ? "" : `<li class="is-live"><span class="yr">${CUR}</span><span class="champ">Nessun risultato ancora</span><span class="sub">categoria nuova</span></li>`) +
       g.seasons.map((s) => {
         const { list, st } = champions(g.id, s);
         const live = s === CUR;
@@ -321,7 +322,7 @@
     let wa = 0, wb = 0, tie = 0, n = 0, sa = 0, sb = 0, ns = 0;
     const per = {};
     for (const m of D.matches) {
-      if (m.game === "uno") continue;
+      if (GAME[m.game] && GAME[m.game].mode === "vincitore") continue;
       const ra = m.results.find((r) => r.p === a), rb = m.results.find((r) => r.p === b);
       if (!ra || !rb || ra.pos == null || rb.pos == null) continue;
       n++; const k = (per[m.game] ||= { a: 0, b: 0, t: 0 });

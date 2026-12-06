@@ -525,6 +525,7 @@ details.post[open] .post-chev { transform: rotate(-135deg); }
 body[data-game="uno"] .game-banner { background-image: url("img/gioco-uno.jpg"); }
 body[data-game="sbg"] .game-banner { background-image: url("img/gioco-sbg.jpg"); }
 body[data-game="gta"] .game-banner { background-image: url("img/gioco-gta.jpg"); }
+body[data-game="cheaters"] .game-banner { background-image: url("img/gioco-uno.jpg"); }
 .game-banner::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgb(0 0 0 / .78) 0, rgb(0 0 0 / .35) 50%, transparent 80%); }
 .game-banner > div { position: relative; padding: 18px 22px; display: grid; gap: 2px; }
 .game-banner span { font: 600 .78rem/1.2 var(--font-display); letter-spacing: .14em; text-transform: uppercase; color: var(--flag); }

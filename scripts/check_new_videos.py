@@ -54,7 +54,7 @@ OTHER_GAME_NAMES = (r"\bGTA\b|GTA\s*V?I\b|GTAV?I\b|GTA\s*6|grand\s*theft|minecra
                     r"counter|\bma\s+su\b|\bma\s+(?:non|siamo)\b|nuovo\s*gioco|vita\s*reale|dal\s*vivo|\birl\b|roleplay|\bRP\b")
 GTA_V = r"GTA\s*(?:V|5)\b(?!I)|GTAV\b(?!I)|GTA\s*online"
 # Titoli che POTREBBERO interessare il sito: se non è tutto chiaro finiscono "da verificare" (chiedere a Matteo)
-MAYBE = r"golf|sdrogo|ghsbr|corse|addobbo|\bUNO\b"
+MAYBE = r"golf|sdrogo|ghsbr|corse|addobbo|\bUNO\b|cheater"
 REVIEW = "Da verificare"  # etichetta nel foglio Partite: il sito non mostra queste righe
 
 
@@ -82,6 +82,10 @@ def classify(title, tags):
         if re.search(GTA_V, title + " | " + tagtext, re.I) and not re.search(r"GTA\s*V?I\b|GTAV?I\b|GTA\s*6", title, re.I):
             return "GTA V Online", None
         return "GTA V Online", "corse ma non è scritto che sono su GTA V"
+    if re.search(r"UNO\s*MAFIOS|cheater'?s\s*table", title, re.I):  # Matteo 06/12: UNO mafioso = Cheater's Table
+        if other:
+            return "Cheater's Table", f"Cheater's Table ma il titolo nomina altro ({other.group(0)})"
+        return "Cheater's Table", None
     if is_uno(title):
         live = re.search(r"giochi\s*\W*\s*melagoo?d|melagoo?dian|dal\s*vivo|\birl\b|carte\s*vere|si\s*eliminano", title, re.I)
         if live:
