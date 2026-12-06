@@ -28,7 +28,7 @@ REVIEW_FILE = ROOT / "data" / "da_verificare.md"
 PUBLISHED = ROOT / "data" / "published.json"  # ora esatta di uscita di ogni video (serve ai pronostici)
 
 
-OTHER_GAMES = r"\bGTA\b|\bgolf|\bcorse\b|minecraft|fortnite|mario|trackmania|\bep\.?\s*\d|episodio"
+OTHER_GAMES = r"\bGTA\b|\bgolf|\bcorse\b|minecraft|fortnite|mario|trackmania|\bep\.?\s*\d|episodio|mafios|criminal"  # UNO mafioso/criminale = altro gioco (Matteo 06/12)
 UNO_CONTEXT = (
     r"^\W*UNO\b"                                  # titolo che inizia con UNO ("UNO CONIGLI RABBIOSI")
     r"|\b(?i:a|ad|di|su|senza)\s+[\"'“]?UNO\b"    # "giocare ad UNO", "partita di UNO", "su UNO"
