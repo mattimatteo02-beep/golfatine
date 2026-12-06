@@ -82,7 +82,7 @@ def classify(title, tags):
         if re.search(GTA_V, title + " | " + tagtext, re.I) and not re.search(r"GTA\s*V?I\b|GTAV?I\b|GTA\s*6", title, re.I):
             return "GTA V Online", None
         return "GTA V Online", "corse ma non è scritto che sono su GTA V"
-    if re.search(r"UNO\s*MAFIOS|cheater'?s\s*table", title, re.I):  # Matteo 06/12: UNO mafioso = Cheater's Table
+    if re.search(r"UNO\s*(?:MAFIOS|CRIMINAL)|cheater'?s\s*table", title, re.I):  # Matteo 06/12: UNO mafioso = Cheater's Table
         if other:
             return "Cheater's Table", f"Cheater's Table ma il titolo nomina altro ({other.group(0)})"
         return "Cheater's Table", None
