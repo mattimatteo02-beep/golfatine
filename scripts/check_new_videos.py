@@ -203,10 +203,13 @@ def main():
                 continue
             players = members(t, OWNER[channel], tags or [])
             if len(players) < MIN_MEMBERS:
-                if tags is not None:  # tag letti e c'è un solo membro: non è un video di gruppo, mai sul sito
+                if tags is not None and doubt:  # un solo membro e gioco incerto: non è un video di gruppo, mai sul sito
                     skipped.append(f"{v['published'][:10]} {channel}: {t}")
                     continue
-                doubt = doubt or "trovato un solo membro del gruppo (tag del video non leggibili)"
+                # Gioco certo ma un solo nome in titolo/tag (es. golfatina di Gabbo senza nomi nel titolo):
+                # mai sul sito da solo, ma va controllato chi gioca davvero invece di perderlo
+                doubt = doubt or ("nel titolo e nei tag c'è un solo membro del gruppo: controllare chi gioca"
+                                  if tags is not None else "trovato un solo membro del gruppo (tag del video non leggibili)")
             if tags is None and not doubt:
                 doubt = "tag del video non leggibili: gioco e partecipanti presi solo dal titolo"
             last_row += 1
