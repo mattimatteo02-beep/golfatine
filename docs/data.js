@@ -14040,16 +14040,6 @@ window.GOLFATINE = {
  ],
  "unreadable": [
   {
-   "id": "cz_9RvZs2xc",
-   "date": "2026-12-06",
-   "season": 2026,
-   "game": "golf",
-   "channel": "GaBBoDSQ",
-   "title": "IL RITORNO MATTO DELLE SDROGO GOLFATINE post GTA VI",
-   "url": "https://www.youtube.com/watch?v=cz_9RvZs2xc",
-   "note": "aggiunta a mano il 06/12 (mappa Whispering Hollow; partecipanti dalla trascrizione: Gabbo saluta e ringrazia Rohn, Masseo, Delux e Dread): risultato da inserire"
-  },
-  {
    "id": "m1GO9Tr1WmE",
    "date": "2026-10-30",
    "season": 2026,
@@ -15081,6 +15071,22 @@ window.GOLFATINE = {
   }
  ],
  "pending": [
+  {
+   "id": "cz_9RvZs2xc",
+   "date": "2026-12-06",
+   "season": 2026,
+   "game": "golf",
+   "channel": "GaBBoDSQ",
+   "title": "IL RITORNO MATTO DELLE SDROGO GOLFATINE post GTA VI",
+   "url": "https://www.youtube.com/watch?v=cz_9RvZs2xc",
+   "players": [
+    "gabbo",
+    "rohn",
+    "delux",
+    "dread",
+    "masseo"
+   ]
+  },
   {
    "id": "xri6CeM11i4",
    "date": "2026-12-04",
