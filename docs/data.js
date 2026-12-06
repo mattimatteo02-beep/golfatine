@@ -15104,6 +15104,21 @@ window.GOLFATINE = {
    ]
   },
   {
+   "id": "GgkQ4rp0ItE",
+   "date": "2026-12-03",
+   "season": 2026,
+   "game": "uno",
+   "channel": "Delux",
+   "title": "IL RITORNO DELL’UNO MAFIOSO con Delux, Rohn, Dread & Masseo",
+   "url": "https://www.youtube.com/watch?v=GgkQ4rp0ItE",
+   "players": [
+    "rohn",
+    "delux",
+    "dread",
+    "masseo"
+   ]
+  },
+  {
    "id": "V_n0N6JUXAw",
    "date": "2026-11-18",
    "season": 2026,
