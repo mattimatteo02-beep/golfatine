@@ -131,6 +131,13 @@ window.GOLFATINE = {
     2017,
     2016
    ]
+  },
+  {
+   "id": "cheaters",
+   "name": "Cheater's Table",
+   "short": "Cheater's Table",
+   "mode": "vincitore",
+   "seasons": []
   }
  ],
  "matches": [
@@ -15099,6 +15106,21 @@ window.GOLFATINE = {
     "rohn",
     "delux",
     "gabbo",
+    "dread",
+    "masseo"
+   ]
+  },
+  {
+   "id": "GgkQ4rp0ItE",
+   "date": "2026-12-03",
+   "season": 2026,
+   "game": "cheaters",
+   "channel": "Delux",
+   "title": "IL RITORNO DELL’UNO MAFIOSO con Delux, Rohn, Dread & Masseo",
+   "url": "https://www.youtube.com/watch?v=GgkQ4rp0ItE",
+   "players": [
+    "rohn",
+    "delux",
     "dread",
     "masseo"
    ]
