@@ -15174,7 +15174,7 @@ window.GOLFATINE = {
    "id": "MWyLk3R5Wjk",
    "date": "2026-11-15",
    "season": 2026,
-   "game": "uno",
+   "game": "cheaters",
    "channel": "GaBBoDSQ",
    "title": "GIOCHIAMO A UNO CRIMINALE ( NUOVO GIOCO FOLLE ) con Delux Rohn e Mollu",
    "url": "https://www.youtube.com/watch?v=MWyLk3R5Wjk",
