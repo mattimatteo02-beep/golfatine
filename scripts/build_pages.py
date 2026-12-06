@@ -32,6 +32,10 @@ GAME_TEXT = {
         "Nei video del gruppo si gioca alla versione per computer, a volte con varianti come la modalità a squadre o le regole della casa. Spesso la partita va avanti per più mani fino a un punteggio obiettivo.",
         "Per UNO il gioco mostra con chiarezza soltanto chi vince, quindi UMC conta solo il vincitore di ogni video. Se vince un ospite esterno al gruppo, quel video non dà la vittoria a nessuno dei sette.",
     ],
+    "cheaters": [
+        "Cheater's Table è un gioco di carte per computer che somiglia a UNO, ma con una differenza: quando non hai una carta da giocare puoi barare. Chi bara può farlo davvero o fingere, e il giocatore dopo deve indovinare se c'è stato l'imbroglio. Nei video del gruppo è comparso anche con il nome di \"UNO mafioso\".",
+        "È una categoria a sé, separata da UNO. Come per UNO, UMC conta solo il vincitore di ogni video.",
+    ],
     "gta": [
         "Le Sdrogo Corse sono le gare in GTA V Online organizzate dal gruppo: liste di corse create dai giocatori, con auto improbabili, piste assurde, salti nel vuoto e incidenti a catena. Il nome viene dai titoli dei video, ed è diventato una piccola tradizione che va avanti dal 2016.",
         "Ogni video contiene una lista di gare. Alla fine della lista GTA mostra la classifica a punti: chi è primo vince la lista. UMC registra per ogni giocatore la posizione nella lista, i punti totali e quante singole gare ha vinto (una gara vinta vale 15 punti).",
@@ -269,6 +273,10 @@ def game_page(gid):
     body = [f'<h1 class="sp-h1">{e(g["name"])}</h1>']
     body += [f"<p>{e(t)}</p>" for t in GAME_TEXT.get(gid, [])]
 
+    if not ms:
+        body.append(f"<p>Per ora UMC non ha ancora un risultato di {e(g['short'])}: la classifica parte con la prima partita registrata.</p>")
+        return page(f"gioco-{gid}.html", g["name"], f"{g['name']} nel gruppo MELAGODO: classifica e partite.", "\n".join(body),
+                    [("archivio.html", "Archivio")], banner=f"gioco-{gid}.jpg" if (ROOT / "docs" / "img" / f"gioco-{gid}.jpg").exists() else "gioco-uno.jpg")
     first = min(m["date"] for m in ms)
     lead = allst["rows"][0] if allst["rows"] else None
     summary = (f"UMC ha registrato {plural(len(ms), 'partita', 'partite')} di {e(g['short'])} in "
@@ -305,7 +313,7 @@ def game_page(gid):
         body.append(f"<h3>Le partite del {y}</h3>")
         body.append(match_table(st["matches"]))
     desc = f"{g['name']} nel gruppo MELAGODO: albo d'oro, classifica di sempre e tutte le partite stagione per stagione."
-    return page(f"gioco-{gid}.html", g["name"], desc, "\n".join(body), [("archivio.html", "Archivio")], banner="hero-golf.jpg" if gid == "golf" else f"gioco-{gid}.jpg")
+    return page(f"gioco-{gid}.html", g["name"], desc, "\n".join(body), [("archivio.html", "Archivio")], banner="hero-golf.jpg" if gid == "golf" else (f"gioco-{gid}.jpg" if (ROOT / "docs" / "img" / f"gioco-{gid}.jpg").exists() else "gioco-uno.jpg"))
 
 
 def golf_extras(ms):
@@ -595,7 +603,7 @@ def about_page():
 <ul>
 <li><a href="index.html#classifiche">Classifiche</a> di ogni gioco e di ogni stagione, aggiornate a ogni video.</li>
 <li>Una pagina per ogni giocatore, con titoli, statistiche e confronti diretti: per esempio <a href="giocatore-{CORE[0]}.html">{e(name(CORE[0]))}</a>.</li>
-<li>Le pagine dei giochi: <a href="gioco-golf.html">Golf With Your Friends</a>, <a href="gioco-sbg.html">Super Battle Golf</a>, <a href="gioco-uno.html">UNO</a> e <a href="gioco-gta.html">Sdrogo Corse in GTA V</a>.</li>
+<li>Le pagine dei giochi: <a href="gioco-golf.html">Golf With Your Friends</a>, <a href="gioco-sbg.html">Super Battle Golf</a>, <a href="gioco-uno.html">UNO</a>, <a href="gioco-gta.html">Sdrogo Corse in GTA V</a> e <a href="gioco-cheaters.html">Cheater's Table</a>.</li>
 <li>Le <a href="archivio.html">stagioni</a> dal 2016 a oggi, con campioni e partite di ogni anno.</li>
 <li>I <a href="index.html#pronostici">pronostici</a>: i fan possono registrarsi e scommettere gettoni virtuali su chi vincerà il prossimo video. I gettoni sono gratuiti e non hanno alcun valore in denaro.</li>
 </ul>
@@ -614,7 +622,7 @@ def rules_page():
 <li>Ogni video di gruppo pubblicato su uno dei canali dei sette è una partita. Se lo stesso video esce su due canali (per esempio i punti di vista di due giocatori), viene contato una volta sola.</li>
 <li>Serve che giochino almeno due membri del gruppo. I video in cui c'è un solo membro con amici esterni non contano.</li>
 <li>La stagione è l'anno di pubblicazione del video: un video uscito il 31 dicembre vale per quell'anno, uno uscito il 1° gennaio per l'anno nuovo.</li>
-<li>I giochi contati oggi sono quattro: <a href="gioco-golf.html">Golf With Your Friends</a>, <a href="gioco-sbg.html">Super Battle Golf</a>, <a href="gioco-uno.html">UNO</a> e le <a href="gioco-gta.html">Sdrogo Corse in GTA V</a>. Altri giochi (come Trackmania) potranno arrivare più avanti.</li>
+<li>I giochi contati oggi sono cinque: <a href="gioco-golf.html">Golf With Your Friends</a>, <a href="gioco-sbg.html">Super Battle Golf</a>, <a href="gioco-uno.html">UNO</a>, le <a href="gioco-gta.html">Sdrogo Corse in GTA V</a> e <a href="gioco-cheaters.html">Cheater's Table</a>. Altri giochi (come Trackmania) potranno arrivare più avanti.</li>
 </ul>
 <h2>2. Come si legge il risultato</h2>
 <ul>
@@ -622,6 +630,7 @@ def rules_page():
 <li><strong>Super Battle Golf</strong>: conta la classifica finale a punti, con il punteggio di ciascuno.</li>
 <li><strong>Sdrogo Corse</strong>: ogni video è una lista di gare. Conta la classifica a punti alla fine della lista; registriamo anche quante singole gare ha vinto ciascuno (una gara vinta vale 15 punti nel gioco). Le corse contano dal 2016 in poi.</li>
 <li><strong>UNO</strong>: il gioco mostra con chiarezza solo il vincitore, quindi conta solo chi vince il video.</li>
+<li><strong>Cheater's Table</strong> (nei titoli a volte "UNO mafioso"): è un gioco diverso da UNO e ha una classifica sua; come per UNO conta solo il vincitore.</li>
 <li>Se il tabellone finale non è leggibile, la partita non viene contata. Oggi i video in questa situazione sono {n_unread}: restano in un elenco separato e vengono recuperati se qualcuno manda uno screenshot del risultato.</li>
 </ul>
 <h2>3. Vittorie, podi e classifiche</h2>

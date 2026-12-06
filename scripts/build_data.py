@@ -6,7 +6,7 @@ Uso:  python3 scripts/build_data.py
 Regole (le stesse del foglio "Classifiche" del modello):
 - ogni video è una partita; le stagioni sono gli anni solari;
 - Golf With Your Friends e Super Battle Golf: conta la posizione finale di ogni giocatore;
-- UNO: conta solo il vincitore del video;
+- UNO e Cheater's Table: conta solo il vincitore del video;
 - Sdrogo Corse (GTA V, dal 2016): ogni video è un elenco di gare, conta la posizione finale
   nell'elenco; in più si contano le singole gare vinte;
 - pari merito al 1° posto = vittoria per tutti;
@@ -31,6 +31,8 @@ GAMES = {
     "Super Battle Golf": {"id": "sbg", "name": "Super Battle Golf", "short": "Super Battle Golf", "mode": "posizioni"},
     "UNO": {"id": "uno", "name": "UNO", "short": "UNO", "mode": "vincitore"},
     "GTA V Online": {"id": "gta", "name": "Sdrogo Corse (GTA V)", "short": "Sdrogo Corse", "mode": "posizioni"},
+    # "UNO mafioso" nei titoli: per Matteo (06/12) è un altro gioco, categoria a sé
+    "Cheater's Table": {"id": "cheaters", "name": "Cheater's Table", "short": "Cheater's Table", "mode": "vincitore"},
 }
 
 
@@ -220,7 +222,7 @@ def main():
             lista = re.search(r"lista '([^']+)'", str(r["note"] or ""))
             if lista:
                 base["list"] = lista.group(1)
-        elif game["id"] == "uno" and r["vincitore"]:
+        elif game["mode"] == "vincitore" and r["vincitore"]:
             winners = set(ids(r["vincitore"]))
             parts = ids(r["partecipanti"])
             for w in winners:

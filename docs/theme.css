@@ -7,6 +7,7 @@ body { --fairway: #1c1d20; --fairway-ink: #f2f2f2; --brand: #0f4a34; --brand-hi:
 .hero-in { position: relative; z-index: 1; }
 .cookie-btn button.primary { background: var(--flag); border-color: var(--flag); color: #14120a; }
 body[data-game="uno"] { --brand: #b5121b; --brand-hi: #e3202b; --flag: #f7d117; --focus: #f7d117; }
+body[data-game="cheaters"] { --brand: #1d1a12; --brand-hi: #c9a227; --flag: #c9a227; --focus: #f2c94c; }
 body[data-game="sbg"] { --brand: #142a6b; --brand-hi: #3d63ff; --flag: #ff7a1a; --focus: #ff9a4d; }
 body[data-game="gta"] { --brand: #0e0b14; --brand-hi: #b026ff; --flag: #d13bff; --focus: #ff8a1f; --neon: linear-gradient(90deg, #b026ff, #ff2bd6 50%, #ff8a1f); }
 /* Sdrogo Corse: sfumatura neon viola -> arancione al posto del colore pieno */
