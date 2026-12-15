@@ -1,7 +1,7 @@
 // File generato da scripts/build_data.py: non modificarlo a mano.
 window.GOLFATINE = {
- "updated": "2026-12-06",
- "lastMatch": "2026-12-02",
+ "updated": "2026-12-15",
+ "lastMatch": "2026-12-15",
  "players": {
   "dread": {
    "name": "Dread",
@@ -141,6 +141,63 @@ window.GOLFATINE = {
   }
  ],
  "matches": [
+  {
+   "id": "YKOHT48rhis",
+   "date": "2026-12-15",
+   "season": 2026,
+   "game": "golf",
+   "channel": "Just Rohn JR",
+   "title": "GOLFATINA A TRE SQUADRE SUPER COMPETITIVA w/ROHN, DREAD, GABBO, DELUX, MOLLU e il MASSEO ⛳",
+   "url": "https://www.youtube.com/watch?v=YKOHT48rhis",
+   "map": "2 Shots 9 Spots",
+   "par": 59,
+   "format": "squadre",
+   "results": [
+    {
+     "p": "delux",
+     "pos": 1,
+     "strokes": 61,
+     "hio": 3,
+     "toPar": 2
+    },
+    {
+     "p": "masseo",
+     "pos": 1,
+     "strokes": 83,
+     "hio": 3,
+     "toPar": 24
+    },
+    {
+     "p": "rohn",
+     "pos": 2,
+     "strokes": 86,
+     "hio": 1,
+     "toPar": 27
+    },
+    {
+     "p": "mollu",
+     "pos": 2,
+     "strokes": 72,
+     "hio": 2,
+     "toPar": 13
+    },
+    {
+     "p": "gabbo",
+     "pos": 3,
+     "strokes": 89,
+     "hio": 3,
+     "toPar": 30
+    },
+    {
+     "p": "dread",
+     "pos": 3,
+     "strokes": 87,
+     "hio": 4,
+     "toPar": 28
+    }
+   ],
+   "note": "tabellone finale letto dallo screenshot di Matteo (15/12); partita a tre squadre (punteggio medio arrotondato per difetto): squadra A Delux+ilMasseo 72, squadra B Rohn+Mollu 79, squadra C Gabbo+nonsonodread 88, vince A; squadre dedotte dalle icone; il tabellone mostra tutti al 1 posto"
+  },
   {
    "id": "MTPjDIrv5pE",
    "date": "2026-12-02",
@@ -15187,6 +15244,26 @@ window.GOLFATINE = {
   }
  ],
  "maps": {
+  "2 Shots 9 Spots": [
+   2,
+   2,
+   4,
+   4,
+   4,
+   4,
+   1,
+   1,
+   4,
+   4,
+   3,
+   5,
+   1,
+   1,
+   4,
+   5,
+   5,
+   5
+  ],
   "A Little Adventure": [
    1,
    2,
