@@ -1,7 +1,7 @@
 // File generato da scripts/build_data.py: non modificarlo a mano.
 window.GOLFATINE = {
- "updated": "2026-12-15",
- "lastMatch": "2026-12-15",
+ "updated": "2026-12-21",
+ "lastMatch": "2026-12-16",
  "players": {
   "dread": {
    "name": "Dread",
@@ -141,6 +141,55 @@ window.GOLFATINE = {
   }
  ],
  "matches": [
+  {
+   "id": "EPoXrGiPOLA",
+   "date": "2026-12-16",
+   "season": 2026,
+   "game": "golf",
+   "channel": "Around Dread",
+   "title": "GOLFATINA DIABOLICA con Dread, Mollu, Masseo, Gabbo, Delux",
+   "url": "https://www.youtube.com/watch?v=EPoXrGiPOLA",
+   "map": "Melagoodo Hard Mode",
+   "par": 54,
+   "results": [
+    {
+     "p": "masseo",
+     "pos": 1,
+     "strokes": 146,
+     "hio": 1,
+     "toPar": 92
+    },
+    {
+     "p": "mollu",
+     "pos": 2,
+     "strokes": 159,
+     "hio": 1,
+     "toPar": 105
+    },
+    {
+     "p": "dread",
+     "pos": 3,
+     "strokes": 170,
+     "hio": 1,
+     "toPar": 116
+    },
+    {
+     "p": "gabbo",
+     "pos": 4,
+     "strokes": 183,
+     "hio": 0,
+     "toPar": 129
+    },
+    {
+     "p": "delux",
+     "pos": 5,
+     "strokes": 193,
+     "hio": 0,
+     "toPar": 139
+    }
+   ],
+   "note": "aggiunta in automatico il 16/12; tabellone finale letto dallo screenshot di Matteo (16/12), mappa Melagoodo Hard Mode"
+  },
   {
    "id": "YKOHT48rhis",
    "date": "2026-12-15",
@@ -16268,6 +16317,26 @@ window.GOLFATINE = {
    6,
    5,
    8
+  ],
+  "Melagoodo Hard Mode": [
+   3,
+   3,
+   2,
+   2,
+   1,
+   4,
+   3,
+   3,
+   3,
+   3,
+   2,
+   4,
+   7,
+   4,
+   2,
+   3,
+   2,
+   3
   ],
   "Midnight Manor": [
    2,
