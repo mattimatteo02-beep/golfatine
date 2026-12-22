@@ -1,6 +1,6 @@
 // File generato da scripts/build_data.py: non modificarlo a mano.
 window.GOLFATINE = {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "lastMatch": "2026-12-16",
  "players": {
   "dread": {
@@ -15184,6 +15184,39 @@ window.GOLFATINE = {
   }
  ],
  "pending": [
+  {
+   "id": "6xEm9ZQMM_M",
+   "date": "2026-12-20",
+   "season": 2026,
+   "game": "golf",
+   "channel": "GaBBoDSQ",
+   "title": "SDROGO GOLFATINA NATALIZIA w/ Dread Rohn Mollu e Jtaz",
+   "url": "https://www.youtube.com/watch?v=6xEm9ZQMM_M",
+   "players": [
+    "gabbo",
+    "rohn",
+    "dread",
+    "mollu",
+    "jtaz"
+   ]
+  },
+  {
+   "id": "yVmWKXFlhKA",
+   "date": "2026-12-10",
+   "season": 2026,
+   "game": "golf",
+   "channel": "Delux",
+   "title": "LA MAPPA DI CLAUDIO DELLA SNAI. con Delux, Masseo, Mollunbark, Dreddone, Gambio & Just Gohng",
+   "url": "https://www.youtube.com/watch?v=yVmWKXFlhKA",
+   "players": [
+    "delux",
+    "masseo",
+    "mollu",
+    "dread",
+    "gabbo",
+    "rohn"
+   ]
+  },
   {
    "id": "cz_9RvZs2xc",
    "date": "2026-12-06",
