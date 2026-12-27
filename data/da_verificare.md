@@ -3,6 +3,7 @@
 Questi video NON sono sul sito. Per pubblicarne uno: nel foglio Partite metti il gioco giusto
 nella colonna gioco (e controlla i partecipanti); se non va sul sito metti "Non conta".
 
+- 2026-12-27 · JTaz Extra · [ZUGU GOLFATINA NATALIZIA 🎄 con DREAD, ROHN, GABBO, MOLLU, JTAZ](https://www.youtube.com/watch?v=kHWYCyJAQ6g) · membri: rohn, gabbo, dread, mollu, jtaz · DA VERIFICARE con Matteo (27/12): golf ma non si capisce se Golf With Your Friends o Super Battle Golf
 - 2026-12-24 · Just Rohn JR · [GOLFATINA NATALIZIA - IL MIRACOLO DEL NATALE w/ROHN, DREAD, GABBO, , MOLLU e JTAZ ⛳](https://www.youtube.com/watch?v=mmTn7zZv6ZE) · membri: rohn, gabbo, dread, mollu, jtaz · DA VERIFICARE con Matteo (24/12): golf ma non si capisce se Golf With Your Friends o Super Battle Golf
 - 2026-12-21 · Just Rohn JR · [UN NUOVO GIOCO DI CALCIO PARTICOLARMENTE SDROGO w/ROHN, DREAD, DELUX e MOLLU⚽️](https://www.youtube.com/watch?v=zVEfUstfK1s) · membri: rohn, delux, dread, mollu · DA VERIFICARE con Matteo (21/12): il titolo contiene una parola del campionato ma non è chiaro che sia una partita
 - 2026-12-19 · Around Dread · [SDROGO BATTAGLIA A PALLE DI NEVE con Dread, Rohn, Mollu, Delux](https://www.youtube.com/watch?v=bfGFNkj-_Pg) · membri: rohn, delux, dread, mollu · DA VERIFICARE con Matteo (19/12): il titolo contiene una parola del campionato ma non è chiaro che sia una partita

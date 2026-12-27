@@ -1,6 +1,6 @@
 // File generato da scripts/build_data.py: non modificarlo a mano.
 window.GOLFATINE = {
- "updated": "2026-12-22",
+ "updated": "2026-12-27",
  "lastMatch": "2026-12-16",
  "players": {
   "dread": {
@@ -15184,6 +15184,21 @@ window.GOLFATINE = {
   }
  ],
  "pending": [
+  {
+   "id": "yieptBJ0yiU",
+   "date": "2026-12-27",
+   "season": 2026,
+   "game": "uno",
+   "channel": "GaBBoDSQ",
+   "title": "UNO a SQUADRE E VOLANO OFFESE  con Dread Rohn e Mollura",
+   "url": "https://www.youtube.com/watch?v=yieptBJ0yiU",
+   "players": [
+    "gabbo",
+    "rohn",
+    "dread",
+    "mollu"
+   ]
+  },
   {
    "id": "6xEm9ZQMM_M",
    "date": "2026-12-20",
