@@ -3,6 +3,8 @@
 Questi video NON sono sul sito. Per pubblicarne uno: nel foglio Partite metti il gioco giusto
 nella colonna gioco (e controlla i partecipanti); se non va sul sito metti "Non conta".
 
+- 2027-01-01 · Just Rohn JR · [SDROGO CORSE FOLLI....IN 2D! con ROHN, DREAD, GABBO e MOLLU 🏎️](https://www.youtube.com/watch?v=j5-_uGIKOaw) · membri: rohn, gabbo, dread, mollu · DA VERIFICARE con Matteo (01/01): corse ma non è scritto che sono su GTA V; gioco probabile GTA V Online
+- 2027-01-01 · Around Dread · [SIAMO DIVENTATI TRASLOCATORI (abbiamo rotto tutto) | SDROGO TRASLOCHI con Dread, Rohn, Mollu, Gabbo](https://www.youtube.com/watch?v=NSUZkigiNiA) · membri: rohn, gabbo, dread, mollu · DA VERIFICARE con Matteo (01/01): il titolo contiene una parola del campionato ma non è chiaro che sia una partita
 - 2026-12-31 · Delux · [BEST OF GOLFATINE! [2026 EDITION] con Delux, Gabbo, Rohn, Dread, Masseo, Mollu & JTaz](https://www.youtube.com/watch?v=o4e4LlNdkaA) · membri: rohn, delux, gabbo, dread, mollu, masseo, jtaz · DA VERIFICARE con Matteo (31/12): golf ma non si capisce se Golf With Your Friends o Super Battle Golf
 - 2026-12-30 · Mollu · [LA GOLFATINA DI NATALE È FINITA BENISSIMO con Mollu, Dread, Gabbo, Rohn e Jtaz](https://www.youtube.com/watch?v=GrgWAEFYSCw) · membri: rohn, gabbo, dread, mollu, jtaz · DA VERIFICARE con Matteo (30/12): golf ma non si capisce se Golf With Your Friends o Super Battle Golf
 - 2026-12-27 · JTaz Extra · [ZUGU GOLFATINA NATALIZIA 🎄 con DREAD, ROHN, GABBO, MOLLU, JTAZ](https://www.youtube.com/watch?v=kHWYCyJAQ6g) · membri: rohn, gabbo, dread, mollu, jtaz · DA VERIFICARE con Matteo (27/12): golf ma non si capisce se Golf With Your Friends o Super Battle Golf
